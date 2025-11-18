@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="medicosf">
+  <DataContextMoniker Name="/medicosfDataContext" />
+  <nestedChildShapes>
+    <classShape Id="18e604fd-cc04-431d-8b9f-e10aa1a97336" absoluteBounds="2.75, 2, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/medicosfDataContext/Medicos" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5593033e-031e-4e3f-a40e-8dbe8c7825ab" absoluteBounds="2.7649999999999997, 2.46, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>
